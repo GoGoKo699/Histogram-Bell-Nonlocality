@@ -26,6 +26,16 @@ The limiting values repeat with a period dividing $`M`$. For the ideal and share
 
 With $`a`$ possible local outcomes and known batch size, one needs $`a-1`$ counters of $`\lceil\log_2 M\rceil`$ bits. Increment the appropriate counter on each readout, omitting one reference outcome. The bound is on streaming memory. Choosing the modulus and optimizing a Bell test offline can be expensive.
 
+## A noise threshold
+
+On each shot, replace the pair of words with probability $`p`$ by two independent uniform legal words. On odd batches with $`np\to\lambda`$ finite, the gap tends to
+
+```math
+\max\{0,1/9-(1-e^{-\lambda})/2\}.
+```
+
+It vanishes at $`\lambda=\log(9/7)`$ expected replacements. The [uniform bound](science/tilt.md) controls the difference between the full-data distance and the parity prediction even when the noise changes with batch size.
+
 ## Reading routes
 
 - [Experiment and theorem](science/model.md) gives the precise operational question and its quantifiers.
