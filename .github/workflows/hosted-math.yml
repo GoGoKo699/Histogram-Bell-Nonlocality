@@ -27,8 +27,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: '830ea83b5ca54e38bd46b62f9c5f23f4027ceb3b'
-      PROOF_PAGE: 'README.md'
+      CAPTURE_REVISION: '35be3de58a0cec699a4507e3836b071bb4c78ba8'
+      PROOF_PAGE: 'science/scalar-lift.md'
     steps:
       - name: Check out validation helper source
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
