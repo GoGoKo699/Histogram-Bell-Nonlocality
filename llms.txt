@@ -1,0 +1,20 @@
+# Histogram Bell Nonlocality
+
+A fixed finite quantum experiment is repeated independently with settings held fixed within each batch. Only local outcome histograms are observed. The metric minimizes maximum-context total variation over mixtures of deterministic local tables. The counter guarantee is additive and asymptotic. Neither uniform convergence over changing boxes nor exact membership at finite size follows from it.
+
+## Scientific questions
+
+- [Observation and metric](science/model.md) — What does a detector retain and what does a local competitor know?
+- [Finite-counter proof](science/scalar-lift.md) — How are covariance completion, Smith exponents, rounding, conditional probability and optimal overlap combined?
+- [Support test](science/interpretation.md) — When do all residue limits vanish, and why is nonsignaling insufficient?
+- [Magic square](science/magic-square.md) — Why do common and independent no-click flags with identical efficiency yield different limits?
+- [Replacement noise](science/replacements.md) — What changes when noise depends on batch size?
+- [Signed correction](science/tilt.md) — Why is the parity prediction accurate uniformly for this channel?
+
+## Work through the project
+
+- [Overview](README.md) — Claims and reading routes.
+- [Milestones](learning/MILESTONES.md) — Dependencies from M01 through M30.
+- [Bridge](learning/BELL_BRIDGE.md) — Brunner et al. to the histogram model.
+- [Related work](references/RELATED_WORK.md) and [bibliography](references/references.bib) — Prior results and their scope.
+- [Verification](verification/README.md) and [counter implementation](code/README.md) — Reproduction and numerical limits.
