@@ -27,7 +27,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: '35be3de58a0cec699a4507e3836b071bb4c78ba8'
+      CAPTURE_REVISION: '870f53432d652e0a92d7558b45d36a25dd4c92aa'
       PROOF_PAGE: 'science/scalar-lift.md'
     steps:
       - name: Check out validation helper source
