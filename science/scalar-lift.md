@@ -128,7 +128,7 @@ We first record a bound for sampling a Gaussian density $`g_n`$ with mean $`m`$ 
 ```math
 \sum_{y\in T}\sup_{\|v\|\le R}
 |g_n(y+v)-g_n(y)|\le C_R n^{-1/2}.
-\tag{1}
+\qquad(1)
 ```
 
 Indeed, the gradient throughout the ball about $`y`$ is bounded by $`C_R n^{-(k+1)/2}\exp(-a\|y-m\|^2/n)`$ for some $`a>0`$. This follows by differentiating the Gaussian and absorbing the linear factor in a wider Gaussian. The exponential sums to $`O(n^{k/2})`$ uniformly in translations, by integrating a wider Gaussian on the bounded cells about the lattice points. Apply the mean value bound. In dimension zero the left side vanishes. In particular the law of a rounded Gaussian differs in $`\ell^1`$ from the sampled density by $`O(n^{-1/2})`$, by integrating (1) over the cell. Sampled densities below need not have total mass exactly one.
@@ -137,7 +137,7 @@ Indeed, the gradient throughout the ball about $`y`$ is bounded by $`C_R n^{-(k+
 
 ```math
 \sum_{y\in nb+L}|P_{n,c}(y)-g_{n,L}(y)|=O_P(n^{-1/2}).
-\tag{2}
+\qquad(2)
 ```
 
 Here is a proof accounting for arbitrary holes in the one-shot support. List the distinct supported vectors as $`y_0=b,y_1,\ldots,y_s`$ with positive probabilities $`p_i`$. The case $`s=0`$ is deterministic. Let $`K=(K_1,\ldots,K_s)`$ count occurrences of the last $`s`$ categories, with $`K_0=n-\sum_{i=1}^s K_i`$. Put $`p=(p_1,\ldots,p_s)^{\mathsf T}`$ and $`Q=\mathrm{diag}(p)-pp^{\mathsf T}`$. We first approximate the mass of $`K`$ on $`\mathbb Z^s`$ by the sampled density $`f_n`$ of $`N(np,nQ)`$.
@@ -174,7 +174,7 @@ P_{n,c}(J)&=q_c^{-1}+O_P(n^{-1/2}),\\
 \sum_{y\in J}\big|P_{n,c}(y\mid J)-g_{n,D_c}(y)\big|
  &= O_P(n^{-1/2}).
 \end{aligned}
-\tag{3}
+\qquad(3)
 ```
 
 Indeed, the sampled $`D_c`$ density sums to $`1+O_P(n^{-1/2})`$ on $`J`$, and the first line bounds the conditioning denominator away from zero for all sufficiently large $`n`$.
@@ -220,7 +220,7 @@ All shifts $`v-s`$ in the integral are bounded. Equations (1) and (3) therefore 
 ```math
 d_{\mathrm{TV}}\big(\mathcal L(\pi_c(h+Z)),P_{n,c}(\cdot\mid J)\big)
 =O_P(n^{-1/2}).
-\tag{4}
+\qquad(4)
 ```
 
 The bound is uniform over tables and their good contexts. It includes rank zero, where the projection is deterministic. Fiber integration took place before averaging over $`G`$, so no density on the whole of $`W`$ was required.
