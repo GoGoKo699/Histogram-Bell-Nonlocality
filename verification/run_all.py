@@ -10,6 +10,7 @@ root = Path(__file__).resolve().parents[1]
 for args in [
     ["verification/verify_square.py"],
     ["verification/verify_tilt.py"],
+    ["verification/verify_loss.py"],
     ["-m", "unittest", "discover", "-s", "code", "-p", "test_residue.py", "-v"],
     ["code/residue.py"],
 ]:

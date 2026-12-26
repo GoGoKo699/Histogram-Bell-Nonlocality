@@ -28,6 +28,8 @@ On odd batches with $`np\to\lambda`$ finite, the limit is
 
 It reaches zero at $`\lambda=\log(9/7)`$. On even batches it is always zero in the limit. If $`np\to\infty`$ both limits vanish. The replacement probability at which the lower bound disappears in a finite odd batch is $`1-(7/9)^{1/n}`$. The bound alone does not establish a threshold for exact histogram locality.
 
+With [independent losses as well](independent-loss.md), this discrepancy probability applies on pairs of complete reports. An exclusive click makes the discrepancy fair on the other typical pairs. The detector must then distinguish a complete batch from an incomplete one.
+
 ## The bit that matters
 
 At the intersection of the selected row and column, the second bit equals the first plus a random flip modulo two. The flip probability is $`p/2`$ because the independent replacement still agrees half the time. The whole flip string is independent of either side's bit string separately. Consequently the two intersection counts $`X,Y`$ each have the fair binomial law $`B_n`$, and the indicator

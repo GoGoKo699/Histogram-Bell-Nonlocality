@@ -114,16 +114,16 @@ Derive the nine Pauli correlations, invert word counts and count the unavoidable
 
 ### M27 · Why can equal efficiencies disagree?
 
-Use a bound allowing setting-dependent local click totals and contrast independent flags. Build on M05, M26. Shared loss preserves a common random batch size. [Square](../science/magic-square.md)
+Use a bound allowing setting-dependent local click totals and contrast independent flags. Build on M05, M26. Shared loss preserves a common random batch size. Relate counting each miss to the detection loophole in VII.B.1 of the [review](https://arxiv.org/pdf/1303.2849v3). [Square](../science/magic-square.md)
 
 ### M28 · What happens near a support change?
 
-Convert independent replacements into parity flips and couple the nine mismatch bits. Build on M23, M26. Changing noise with batch size requires a separate estimate. [Noise](../science/replacements.md)
+Convert independent replacements into parity flips and couple the nine mismatch bits. Build on M19, M23, M26. Changing noise with batch size requires a separate estimate. Explain how canceling the unseen line corrections sharpens that estimate. [Noise](../science/replacements.md) · [Correction](../science/tilt.md)
 
-### M29 · How small is the remaining error?
+### M29 · Where does a missed word hide a discrepancy?
 
-Cancel the unobserved line corrections, bound the negative mass and normalize. Build on M19, M28. A signed auxiliary measure yields a valid approximate simulation. [Correction](../science/tilt.md)
+Construct the score for incomplete lines and the matching distribution of potential row and column flags. Build on M04, M19, M27, M28. Explain why one exclusive click makes a parity fair yet shifts a conditional count, and how the binomial width controls that error. [Loss law](../science/independent-loss.md)
 
 ### M30 · What can a finite detector certify?
 
-Reconcile the general theorem, square, noise scale and failure for a nonsignaling box. Build on M12, M24, M25, M27, M29. Separate persistent Bell evidence from exact membership and experimental inference. [Criterion](../science/interpretation.md)
+Use a score saturating the full distance to explain why four reports are exhausted by clean parities. Build on M05, M12, M24, M25, M29. Contrast an absorbing fifth state with every fixed modulus under rare loss. Reconcile this with the fixed-law theorem and its boundary for nonsignaling boxes. Separate a persistent gap from exact finite membership. [Detector memory](../science/detector-memory.md) · [Criterion](../science/interpretation.md)

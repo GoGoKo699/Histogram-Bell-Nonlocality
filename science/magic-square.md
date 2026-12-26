@@ -147,6 +147,10 @@ To check a context, initially expose the pair at its corner and the four other o
 
 If either exclusive count vanishes, use arbitrary legal reports with the sampled sizes. The probability of this event is at most $`2(1-\eta(1-\eta))^n`$. On the other strings apply the conditional estimate and average as in the shared case, using each side's binomial size marginal. This proves the independent-flags upper bound.
 
+### When the efficiencies approach one
+
+The exception probability in the preceding construction can stay large when each laboratory misses only a bounded number of shots. A [different coupling](independent-loss.md#how-to-hide-a-parity-disagreement) lets a classical simulator concentrate its discrepancies in incomplete rows or columns. It gives the exact five-symbol distance and a uniform approximation for the full histograms, including asymmetric detection and replacements. The [memory converse](detector-memory.md) explains the role of an absorbing flag.
+
 ## A parity control
 
 Change one Bob column to even word parity and retain the uniform agreeing law. Now a uniform grid of bits with the prescribed line sums exists already at one shot. Each legal agreeing pair fixes five positions and has exactly two completions, so its probability is $`2/16=1/8`$. Drawing independent grids and applying either flag mechanism gives exact locality at every batch size.
