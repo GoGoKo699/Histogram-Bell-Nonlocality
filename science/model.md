@@ -8,7 +8,7 @@ Choose a tuple $`c`$ of local settings, called a context. Each of $`n`$ independ
 
 For example, two observers can each record one zero and one one. These two histograms cannot say whether the individual bits agreed on both shots or disagreed on both. The question is whether the **distribution** of such reports, collected across different batches and settings, can have a local explanation.
 
-We fix a finite number of laboratories, settings and outcomes. The number of copies grows. The state and measurements defining the one-shot behavior $`P`$ stay fixed except in the [separate replacement model](replacements.md). There is no communication during a trial, selection of favorable trials or joint quantum operation across copies. We consider population probabilities. Estimating them from finitely many batches entails further statistical error.
+We fix a finite number of laboratories, settings and outcomes. The number of copies grows. The state and measurements defining the one-shot behavior $`P`$ stay fixed except in the [replacement](replacements.md) and [independent detection](independent-loss.md) experiments with variable noise. There is no communication during a trial, selection of favorable trials or joint quantum operation across copies. We consider population probabilities. Estimating them from finitely many batches entails further statistical error.
 
 ## The classical comparison
 
@@ -46,3 +46,5 @@ For each remainder of $`n`$ the distance approaches a limit given by a finite li
 The real covariance matrices of quantum counts admit one joint Gaussian model. That model captures fluctuations on the scale $`\sqrt n`$. Exact counts still have to lie on translated integer lattices, and projecting a global integer table can skip some locally allowed points. The proof first solves those compatibility conditions for each set of contexts a given table fits. It then rounds a common Gaussian while preserving the correct probability on each feasible class. The distinction matters even when each context in isolation has no congruence obstruction.
 
 The theorem preserves one operational quantity. It does not reconstruct the full histogram from a residue or assert that every preassigned test can be performed using the same small memory. A positive limiting distance witnesses persistent nonlocality. A limit of zero leaves exact finite-batch membership open.
+
+The [five-state result](detector-memory.md) concerns changing efficiencies. There the best four-symbol compression can lose a positive amount of distance, even when applied to an entire histogram offline. An extra absorbing state suffices for the magic square. This distinction depends on the output channel and the scaling of the probabilities.

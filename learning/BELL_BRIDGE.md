@@ -12,6 +12,7 @@ Use the review **Bell nonlocality** by Nicolas Brunner, Daniel Cavalcanti, Stefa
 | II.B.1, especially Eq. (18) | A local behavior is a mixture of deterministic assignments. | M04–M05, M16, M22–M24 |
 | II.B.4 | A game score can reveal the failure of every local strategy. | M26–M28 |
 | V.C.2, discussion of macroscopic locality | A Gaussian fluctuation law can admit a classical model. | M10–M12, M30 |
+| VII.B.1, detection loophole | Both inconclusive and conclusive outcomes enter an all-trial Bell test. | M27–M30 |
 
 ### Change the output alphabet
 
@@ -35,4 +36,12 @@ Next match the probabilities along the allowed directions. The covariance comple
 
 For a fixed box, the [finite program](../code/README.md) depends on the support and the remainder of the batch size. Exact finite-size probabilities still depend on the numerical entries of the box. To see both facts together, compare a positive fixed [replacement probability](../science/replacements.md) with one expected replacement every ten batches. In the first case the odd-batch gap vanishes. In the second, take $`p=0.1/n`$. The limiting gap is about 0.06353 even though both experiments have full support for every batch size.
 
-Finish with the [criterion and counterexample](../science/interpretation.md). They identify which part of the argument requires more than nonsignaling and why a finite counter is sufficient for the distance without being a complete record of the experiment.
+### Keep the evidence of a miss
+
+Return to VII.B.1 of the review. Imagine one shot with ideal magic-square words and independent detection probability $`0.8`$ on each side. In a hundred runs one expects 64 complete pairs of answers, 32 individual misses and four double misses. Scoring a single miss at $`1/3`$ and a double miss at $`1/9`$ gives mean loss $`1/9`$. This is exactly the [classical floor](../science/independent-loss.md#a-score-for-incomplete-lines). Complete pairs alone would appear perfect.
+
+Now group shots into odd batches. Each laboratory can keep the first two running parities and switch to a fifth state on any miss. Substitute the chance of **no miss in the whole batch** for the one-shot efficiency. This predicts the five-symbol threshold. To justify using it for the entire histogram, inspect the [exclusive-click estimate](../science/independent-loss.md#the-effect-of-an-exclusive-click). The last bit contributed by an unpaired click is completely random. Conditioning on it can still shift the count distribution, but the shift is small compared with the spread of the common counts.
+
+The reverse question starts at [what equality would require](../science/detector-memory.md#what-equality-would-require). A simulator can place one unavoidable mismatch anywhere. A score using the whole gap must therefore tell agreement from disagreement at each position. That already occupies four distinct symbols on complete lines. Compare an absorbing miss flag with a counter modulo two when exactly two shots are missed. The former still records the event. The latter has wrapped back to zero. The [general argument](../science/detector-memory.md#why-a-fixed-modulus-can-fail) shows why even the other modular bins together cannot repair this ambiguity at fixed modulus.
+
+Finish with the [criterion and counterexample](../science/interpretation.md). Compare what covariance and integer consistency imply at fixed detector laws with what the rare-loss analysis needs when those laws vary.

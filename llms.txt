@@ -10,6 +10,8 @@ A fixed finite quantum experiment is repeated independently with settings held f
 - [Magic square](science/magic-square.md) — Why do common and independent no-click flags with identical efficiency yield different limits?
 - [Replacement noise](science/replacements.md) — What changes when noise depends on batch size?
 - [Signed correction](science/tilt.md) — Why is the parity prediction accurate uniformly for this channel?
+- [Independent loss](science/independent-loss.md) — How does a five-state detector attain the sharp distance with misses and replacements? The five-symbol formula is exact. Full histogram error is uniformly bounded by a constant over the square root of batch size.
+- [Detector memory](science/detector-memory.md) — Why do four messages lose distance in the positive odd-batch rare-loss regime without replacements? Why does every fixed modulus fail for one-sided rare loss?
 
 ## Work through the project
 
